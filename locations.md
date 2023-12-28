@@ -1,4 +1,21 @@
 [[SECTOR 1]]
-[[SECTOR 1]]
-[[SECTOR 1]]
-[[SECTOR 1]]
+
+[[SECTOR 2]]
+
+[[SECTOR 3]]
+
+[[SECTOR 4]]
+
+[[SECTOR 5]]
+
+[[SECTOR 6]]
+
+[[SECTOR 7]]
+
+[[SECTOR 8]]
+
+[[THE CORE]]
+
+[[THE SPIRE]]
+
+[[THE UPPER PLATE]]
