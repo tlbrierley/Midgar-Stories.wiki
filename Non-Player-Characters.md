@@ -1,10 +1,10 @@
 SLA
 
-  ALLIED
+ALLIED
 
-    [[BREAKER]]
+[[BREAKER]]
 
-    [[WANDERER]]
+[[WANDERER]]
   
   ENEMY
 
