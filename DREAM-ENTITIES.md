@@ -1,0 +1,11 @@
+[[SHEN-RA]]
+
+[[SEPHIROTH]]
+
+[[CLONE DRONE]]
+
+[[R&DAEMON]]
+
+[[TORTUANT]]
+
+[[SHADOW TURKS]]
