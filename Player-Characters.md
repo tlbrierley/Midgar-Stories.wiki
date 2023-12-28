@@ -1,23 +1,25 @@
 SLA : Avalanche PC's
 
-  [[Amber XV]]
+  [[Amber XV]] - [[Pradich]]
 
-  [[Dusk Sunset - MIA]]
+  [[Dusk Sunset - MIA]] [[Jacketpotato03]]
 
-  [[Jäger]]
+  [[Jäger]] - [[LiterateHermit]]
 
-  [[Ludd (Ludruh Askari)]]
+  [[Ludd (Ludruh Askari)]] - [[MageDave]]
 
-  [[Raven - MIA]]
+  [[Raven - MIA]] - [[MageDave]]
 
-  [[Serenity Grace]]
+  [[Serenity Grace]] - [[Wuschel3443]]
 
-  [[Setros - MIA]]
+  [[Setros - MIA]] - [[Kwarper]]
 
-  [[Solomon Grundy - MIA]]
+  [[Solomon Grundy - MIA]] - [[Smiles1759]]
 
-  [[Therion]]
+  [[Therion]] - [[Kwarper]]
 
-  [[Unca]]
+  [[Unca]] - [[Uncabear]]
 
-Sprawl : 
+Sprawl : Final Cut PC's
+
+  [[
