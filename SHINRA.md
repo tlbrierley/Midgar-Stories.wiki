@@ -1,0 +1,22 @@
+
+[[JAY]]
+
+[[RICH]]
+
+[[AERITHS MOM]]
+
+[[PRESIDENT SHINRA]]
+
+[[RUFUS SHINRA]]
+
+[[DR HOJO]]
+
+[[THE DON]]
+
+[[SOLDIER]]
+ 
+[[SHINRA SECURITY]]
+
+[[SHINRA LOCAL GUARD]]
+ 
+[[SHINRA TECH]]
