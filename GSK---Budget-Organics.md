@@ -8,4 +8,4 @@ Public Rep: Illegal organ harvesters.
 
 Corp Rep: Cheap access to medical grade organic tissues, human and otherwise.
 
-Agenda: Discover new biological matter on world.
+Agenda: Discover and exploit new organics
