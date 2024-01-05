@@ -12,6 +12,6 @@ Corporations of the SPRAWL : Final cut so far
 
 [[PICAS]]
 
-[[Shinra]]
+[[Shinra Electric Power company]] ([[Shinra]])
 
 [[Wolf @ the Door Security]]
