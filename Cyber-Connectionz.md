@@ -1,8 +1,10 @@
 CO : Ryan Lawe.
 
-Market: Cybernetic research, psychology and industrial cyberware manufacture
+Morality: Ruthless.
 
-Public Rep: Cybrerpsychonetic research
+Market: Cybernetic research, psychology and industrial cyberware manufacture.
+
+Public Rep: Cybrerpsychonetic research.
 
 Corp Rep: Fledgling tech giant pseudoscientific research.
 
