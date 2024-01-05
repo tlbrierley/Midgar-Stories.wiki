@@ -1,6 +1,6 @@
 CO : Holme Greendale.
 
-Market: Raw / Processed materials and Prefab buildings.
+Market: Raw / Processed materials, worforce and Prefab buildings.
 
 Public Rep: Budget / low quality prefabs
 
