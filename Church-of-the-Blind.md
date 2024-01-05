@@ -1,4 +1,4 @@
-CO : Paul Nakasone.
+CO : Paul Kasone.
 
 Morality: Mixed.
 
