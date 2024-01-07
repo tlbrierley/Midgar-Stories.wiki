@@ -1,16 +1,3 @@
-CO : .
-
-Morality: .
-
-Market: .
-
-Public Rep: .
-
-Corp Rep: .
-
-Agenda: 
-
-
 | CO | **Johan Von Wagnere** |
 |---|---|
 | Morality | Questionable |
