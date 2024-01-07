@@ -2,11 +2,11 @@
 | --- | --- |
 | Planet of Origin | Mort |
 | Age | 3 Years 7 Month (59 Years) |
-| Clearance | . |
+| Clearance | 9.3A |
 | Current Status | MPD |
 | Official Training | Heavy Support |
 | Weapons Carried | Klippo K-1 Inferno (flamethrower), FEN 989 Stormer Cannon (17mm HESH Cannon) |
-| Known Affiliates | . |
+| Known Affiliates | [[Four Aces]], [[Jay]] |
 
 
 
