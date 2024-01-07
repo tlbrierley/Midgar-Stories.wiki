@@ -1,4 +1,4 @@
-(player weapons)
+[player weapons]
 
 
 
