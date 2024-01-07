@@ -1,0 +1,1 @@
+Primary weapon used by [S3TR0s](https://github.com/tlbrierley/Midgar-Stories/wiki/S3TR0s)
