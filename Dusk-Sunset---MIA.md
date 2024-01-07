@@ -2,8 +2,8 @@
 | --- | --- |
 | Planet of Origin | . |
 | Age | . |
-| Clearance | . |
-| Current Status | . |
+| Clearance | 9.1 |
+| Current Status | On Assignment |
 | Official Training | . |
-| Weapons Carried | . |
-| Known Affiliates | . |
+| Weapons Carried | Twin Heavy Pistols |
+| Known Affiliates | Four Aces / Avalanche |
