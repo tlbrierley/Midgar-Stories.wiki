@@ -1,4 +1,3 @@
-C
 | CO | **Nic Bones** |
 |---|---|
 | Morality | Impartial |
