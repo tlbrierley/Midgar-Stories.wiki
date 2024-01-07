@@ -6,4 +6,4 @@
 | Current Status | KIA |
 | Official Training | Ebonite |
 | Weapons Carried | Ebb Sword , Flintlock |
-| Known Affiliates | [[Four Aces]] , [[Avalanche]] |
+| Known Affiliates | [[Four Aces]] / [[Avalanche]] |
