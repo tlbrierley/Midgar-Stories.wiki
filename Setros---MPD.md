@@ -5,7 +5,7 @@
 | Clearance | . |
 | Current Status | MPD |
 | Official Training | Heavy Support |
-| Weapons Carried | Klippo K-1 Inferno (flamethrower), FEN 989 Stormer Cannon (17mm HESH Infantry Burst Cannon) |
+| Weapons Carried | Klippo K-1 Inferno (flamethrower), FEN 989 Stormer Cannon (17mm HESH Cannon) |
 | Known Affiliates | . |
 
 
