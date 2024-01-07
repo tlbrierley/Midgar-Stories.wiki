@@ -1,11 +1,11 @@
 | Name | Setros |
 | --- | --- |
-| Planet of Origin | . |
+| Planet of Origin | Mort |
 | Age | . |
 | Clearance | . |
-| Current Status | . |
-| Official Training | . |
-| Weapons Carried | . |
+| Current Status | MPD |
+| Official Training | Heavy Support |
+| Weapons Carried | Klippo K-1 Inferno (flamethrower), FEN 989 Stormer Cannon (17mm HESH Infantry Burst Cannon) |
 | Known Affiliates | . |
 
 
