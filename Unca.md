@@ -1,9 +1,9 @@
 | Name | Unca |
 | --- | --- |
 | Planet of Origin | . |
-| Age | . |
-| Clearance | . |
-| Current Status | . |
-| Official Training | . |
-| Weapons Carried | . |
-| Known Affiliates | . |
+| Age | 43 |
+| Clearance | 9.9 |
+| Current Status | On Assignment |
+| Official Training | Tech Specialist |
+| Weapons Carried | Assault Carbine |
+| Known Affiliates | [[Four Aces]] / [[Avalanche]] |
