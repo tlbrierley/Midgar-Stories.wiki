@@ -22,7 +22,7 @@ SLA : Avalanche PC's
 
 Sprawl : Final Cut PC's
 
-  [[Morgan Kallette - Infiltrator]] - [[LiterateHermit]]
+  [[Morgan Kallette - Infiltrator]] / [[LiterateHermit]]
 
   [[Serenity Grace]] / [[Wuschel3443]]
 
