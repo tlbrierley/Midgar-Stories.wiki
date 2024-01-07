@@ -1,7 +1,7 @@
 | Name | Setros |
 | --- | --- |
 | Planet of Origin | Mort |
-| Age | . |
+| Age | 3 Years 7 Month (59 Years) |
 | Clearance | . |
 | Current Status | MPD |
 | Official Training | Heavy Support |
