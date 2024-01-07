@@ -12,7 +12,7 @@ SLA : Avalanche PC's
 
   [[Serenity Grace]] / [[Wuschel3443]]
 
-  [[Setros - MIA]] / [[Kwarper]]
+  [[Setros - KIA]] / [[Kwarper]]
 
   [[Solomon Grundy - MIA]] / [[Smiles1759]]
 
