@@ -2,8 +2,8 @@
 | --- | --- |
 | Planet of Origin | . |
 | Age | . |
-| Clearance | . |
-| Current Status | . |
+| Clearance | 9.6 |
+| Current Status | MIA |
 | Official Training | . |
-| Weapons Carried | . |
-| Known Affiliates | . |
+| Weapons Carried | [[Midgars Angel]] |
+| Known Affiliates | [[Four Aces]] / [[Avalanche]] |
