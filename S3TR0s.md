@@ -1,9 +1,9 @@
 S3TR0s
 
 Weapons: 
-Cwispi-Fwyer (Flamethrower. Primary)
-Assault Rifle (Backup)
-Machete (Backup Close.)
+Cwispi-Fwyer (Flamethrower, Primary).
+Assault Rifle (Backup).
+Machete (Backup Close,).
 
 Specialties: Violence. Mayhem. Destruction. 
 
