@@ -1,3 +1,4 @@
-[Player specific weapons]([Player specific weapons])
+(player weapons)
+
 
 
