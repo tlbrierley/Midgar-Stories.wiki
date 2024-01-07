@@ -1,3 +1,13 @@
+| Name | S3TR0s |
+| --- | --- |
+| Planet of Origin | . |
+| Age | . |
+| Clearance | . |
+| Current Status | . |
+| Official Training | . |
+| Weapons Carried | . |
+| Known Affiliates | . |
+
 S3TR0s
 
 Weapons: 
