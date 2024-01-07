@@ -1,7 +1,5 @@
 [[player weapons]]
 
 
-YEET
-
 
 
