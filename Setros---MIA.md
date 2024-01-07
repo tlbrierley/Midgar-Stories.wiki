@@ -1,0 +1,1 @@
+Setros was a bio-engineered super-soldier, designed by SLA industries. 
