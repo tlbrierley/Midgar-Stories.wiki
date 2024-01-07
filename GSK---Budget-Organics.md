@@ -1,11 +1,20 @@
-CO : Johan Von Wagner.
+CO : .
 
-Morality: Questionable.
+Morality: .
 
-Market: Organic tissue sales and distribution.
+Market: .
 
-Public Rep: Illegal organ harvesters.
+Public Rep: .
 
-Corp Rep: Cheap access to medical grade organic tissues, human and otherwise.
+Corp Rep: .
 
-Agenda: Discover and exploit new organics
+Agenda: 
+
+
+| CO | **Johan Von Wagnere** |
+|---|---|
+| Morality | Questionable |
+| Market | Organic tissue sales and distribution |
+| Public Rep | Illegal organ harvesters |
+| Corp Rep | Cheap access to medical grade organic tissues, human and otherwise |
+| Agenda | Discover and exploit new organics |
