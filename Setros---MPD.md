@@ -6,7 +6,7 @@
 | Current Status | MPD |
 | Official Training | Heavy Support |
 | Weapons Carried | Klippo K-1 Inferno (flamethrower), FEN 989 Stormer Cannon (17mm HESH Cannon) |
-| Known Affiliates | [[Four Aces]], [[Jay]] |
+| Known Affiliates | [[Four Aces]], [Shinra](https://github.com/tlbrierley/Midgar-Stories/wiki/Shinra-Electric-Power-company), [Avalanche](https://github.com/tlbrierley/Midgar-Stories/wiki/AVALANCHE) |
 
 
 
