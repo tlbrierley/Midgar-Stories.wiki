@@ -1,7 +1,7 @@
 S3TR0s
 
 Weapons: 
-Cwispi-Fwyer (Flamethrower, Primary).
+[Cwispi Fwyer](https://github.com/tlbrierley/Midgar-Stories/wiki/Cwispi-Fwyer) (Flamethrower, Primary).
 Assault Rifle (Backup).
 Machete (Backup, Close).
 
