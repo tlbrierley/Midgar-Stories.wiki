@@ -1,1 +1,1 @@
-Cwispi-Fwyer.
+[Cwispi Fwyer](https://github.com/tlbrierley/Midgar-Stories/wiki/Cwispi-Fwyer)
