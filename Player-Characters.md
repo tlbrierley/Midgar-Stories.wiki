@@ -26,7 +26,7 @@ Sprawl : Final Cut PC's
 
   [[Serenity Grace]] / [[Wuschel3443]]
 
-  [[Setros - MIA]] / [[Kwarper]]
+  [[S3TR0s]] / [[Kwarper]]
 
   [[Steve]] / [[Smiles1759]]
 
