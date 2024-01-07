@@ -1,3 +1,15 @@
+| Name | Setros |
+| --- | --- |
+| Planet of Origin | . |
+| Age | . |
+| Clearance | . |
+| Current Status | . |
+| Official Training | . |
+| Weapons Carried | . |
+| Known Affiliates | . |
+
+
+
 # Setros
 Setros was a bio-engineered super-soldier, designed by SLA industries. 
 
