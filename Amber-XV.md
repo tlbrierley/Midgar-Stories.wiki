@@ -1,9 +1,9 @@
 | Name | Amber XV |
 | --- | --- |
-| Planet of Origin | . |
+| Planet of Origin | Unnamed |
 | Age | . |
-| Clearance | . |
-| Current Status | . |
-| Official Training | . |
-| Weapons Carried | . |
+| Clearance | N/A |
+| Current Status | MIA |
+| Official Training | N/A |
+| Weapons Carried | Shock baton , Natural Weapons |
 | Known Affiliates | . |
